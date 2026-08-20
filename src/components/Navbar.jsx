@@ -16,7 +16,7 @@ export default function Navbar() {
           to="/"
           className="text-xl font-bold tracking-tight text-white"
         >
-          Rahul Kumar Singh
+          RKS
         </NavLink>
 
         <nav className="flex gap-8">

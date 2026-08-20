@@ -28,15 +28,6 @@ export default function Home() {
 
         <div className="flex gap-4 mt-10 flex-wrap">
 
-          <button className="bg-white text-black px-6 py-3 rounded-xl font-semibold hover:scale-105 transition">
-            <a
-            href="/projects"
-            className="bg-white text-black px-6 py-3 rounded-xl font-semibold hover:scale-105 transition"
-            >
-              View Projects
-            </a>
-          </button>
-
           <button className="border border-slate-700 px-6 py-3 rounded-xl hover:border-white transition">
             <a
               href="https://drive.google.com/drive/folders/1-XaWqPiIFbOtfeu5DVPVpWpSKuCgFW-0?usp=sharing"
@@ -123,6 +114,63 @@ export default function Home() {
            films
            (David Fincher and Brad Pitt are the best duo of all time).
         </p>
+
+      </section>
+
+      {/* Contact */}
+
+      <section className="py-20 border-t border-slate-800">
+
+        <h2 className="text-3xl font-bold mb-4">
+          Find Me
+        </h2>
+
+        <div className="flex flex-wrap gap-4">
+
+          <a
+            href="mailto:rahulkumarsingh0746@gmail.com"
+            className="px-5 py-3 rounded-xl border border-slate-800 bg-slate-900 hover:border-blue-500 transition"
+          >
+            Email
+          </a>
+
+          <a
+            href="https://www.linkedin.com/in/rahul-kumar-singh-352878265/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="px-5 py-3 rounded-xl border border-slate-800 bg-slate-900 hover:border-blue-500 transition"
+          >
+            LinkedIn
+          </a>
+
+          <a
+            href="https://github.com/rks746"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="px-5 py-3 rounded-xl border border-slate-800 bg-slate-900 hover:border-blue-500 transition"
+          >
+            GitHub
+          </a>
+
+          <a
+            href="https://medium.com/@rks746"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="px-5 py-3 rounded-xl border border-slate-800 bg-slate-900 hover:border-blue-500 transition"
+          >
+            Medium
+          </a>
+
+          <a
+            href="https://www.instagram.com/rks_746"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="px-5 py-3 rounded-xl border border-slate-800 bg-slate-900 hover:border-blue-500 transition"
+          >
+            Instagram
+          </a>
+
+        </div>
 
       </section>
 
